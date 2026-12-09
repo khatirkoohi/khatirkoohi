@@ -1,6 +1,6 @@
 # Mojtaba Khatirkoohi
 
-**Senior Backend Engineer** · PHP/Laravel, Python, Postgres
+**Senior Backend Engineer** · Python, Laravel, Postgres
 
 I built and ran a system handling 1M transactions a day, and I bring the same reliability work to AI features: failures, cost, speed and security.
 
@@ -10,4 +10,4 @@ Ten years building backends: network management for national fixed-line voice ne
 
 ### Stack
 
-PHP 8 · Laravel · Python · FastAPI · PostgreSQL · MariaDB/MySQL · Redis · TimescaleDB · Docker · Linux · GitHub Actions · RAG and evaluation
+Python · FastAPI · PHP 8 · Laravel · PostgreSQL · MariaDB/MySQL · Redis · TimescaleDB · Docker · Linux · GitHub Actions · RAG and evaluation
